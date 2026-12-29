@@ -7,6 +7,10 @@
 
 An independent, AI-assisted IT service desk prototype inspired by common workplace and infrastructure support workflows. Built as a **Zellij Studio** portfolio project using synthetic data, not real employer systems or tickets. Development is AI-assisted (ChatGPT/Codex); no unsupported claims about manual authoring or production impact.
 
+![Actual initial browser preview — dark theme](assets/screenshots/desktop-dark.jpg)
+
+[Light theme screenshot](assets/screenshots/desktop-light.jpg) · Captured from the deployed synthetic demo.
+
 ## What it does
 - Classifies incoming tickets and derives rule-based priority.
 - Retrieves relevant knowledge chunks, shows source IDs and a retrieval match heuristic.
