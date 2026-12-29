@@ -1,11 +1,15 @@
 <p align="center"><img src="assets/logo.svg" width="92" alt="ZellijDesk mosaic mark"></p>
 <h1 align="center">ZellijDesk</h1>
 <p align="center"><strong>Ground IT support in knowledge. Keep people in control.</strong></p>
-<p align="center"><a href="https://abdelbarakh.github.io/ZellijDesk/">Browser demo</a> · <a href="docs/CASE_STUDY.md">Engineering case study</a> · <a href="docs/README_de.md">Deutsch</a> · <a href="docs/README_fr.md">Français</a> · <a href="docs/README_ar.md">العربية</a></p>
+<p align="center"><a href="https://abdelbarakh.github.io/ZellijDesk/">Browser demo</a> · <a href="https://abdelbarakh.github.io/ZellijDesk/about/">Project website</a> · <a href="docs/CASE_STUDY.md">Engineering case study</a></p>
+
+<!-- zellij-language-nav -->
+**English** · [العربية](docs/README_ar.md) · [Deutsch](docs/README_de.md) · [Français](docs/README_fr.md) · [हिन्दी](docs/README_hi.md) · [Español](docs/README_es.md) · [Português (Brasil)](docs/README_pt-BR.md) · [简体中文](docs/README_zh-CN.md) · [日本語](docs/README_ja.md) · [한국어](docs/README_ko.md) · [Türkçe](docs/README_tr.md)
+<!-- /zellij-language-nav -->
 
 [![CI](https://github.com/Abdelbarakh/ZellijDesk/actions/workflows/ci.yml/badge.svg)](https://github.com/Abdelbarakh/ZellijDesk/actions/workflows/ci.yml) ![Research preview](https://img.shields.io/badge/status-research_preview-0d9488) ![License](https://img.shields.io/badge/license-MIT-efb34d)
 
-An independent, AI-assisted IT service desk prototype inspired by common workplace and infrastructure support workflows. Built as a **Zellij Studio** portfolio project using synthetic data, not real employer systems or tickets. Development is AI-assisted (ChatGPT/Codex); no unsupported claims about manual authoring or production impact.
+An independent, AI-assisted IT service desk prototype inspired by common workplace and infrastructure support workflows. Built as a **Zellij Studio** portfolio project using synthetic data, not real employer systems or tickets.
 
 ![Actual initial browser preview — dark theme](assets/screenshots/desktop-dark.jpg)
 
