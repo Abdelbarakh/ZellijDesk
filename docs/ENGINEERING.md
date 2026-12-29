@@ -9,6 +9,6 @@ The corpus is small and intentionally aligned with the rules; it is **not indepe
 ## Verification scope
 - Local Python tests: 7 passed using SQLite and local extractive mode; mocked webhook tests verify gating and metadata.
 - React TypeScript production build: passed.
-- Browser smoke test exists to cover ticket create/review, ingestion, navigation, themes and mobile overflow.
+- Browser smoke runs in GitHub Actions for ticket create/review, ingestion, navigation, themes and mobile overflow. Initial GitHub Actions CI run 52530414704 completed successfully; local Chromium unavailable.
 - Postgres/Qdrant/Ollama/n8n runtime integration not executed locally (Docker unavailable in build environment).
 - LLM answer accuracy and hallucination rate not measured. CI workflow runs independent reproducible checks.
