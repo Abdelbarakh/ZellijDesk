@@ -1,0 +1,10 @@
+{
+  "name":"ZellijDesk — approved ticket receipt",
+  "nodes":[
+    {"parameters":{"httpMethod":"POST","path":"zellijdesk-approved","authentication":"headerAuth","responseMode":"responseNode","options":{}},"id":"79c39327-d8c5-4588-a04e-63ecd31f8763","name":"Approved ticket webhook","type":"n8n-nodes-base.webhook","typeVersion":2,"position":[0,0],"webhookId":"17d76206-0dda-4f90-bdf5-6dca5cdd2219"},
+    {"parameters":{"jsCode":"const body = $json.body; if (!body || body.event !== 'ticket.approved' || !/^IT-[a-f0-9]{12}$/.test(body.ticket_id)) { throw new Error('Invalid ticket event'); } return [{json:{accepted:true,ticket_id:body.ticket_id,event:body.event}}];"},"id":"5e57b8c5-95e3-48b0-919c-551b003c4540","name":"Validate event metadata","type":"n8n-nodes-base.code","typeVersion":2,"position":[240,0]},
+    {"parameters":{"respondWith":"json","responseBody":"={{ $json }}","options":{}},"id":"bd30b607-3293-4714-badc-179d5d3b1cf7","name":"Return receipt","type":"n8n-nodes-base.respondToWebhook","typeVersion":1.4,"position":[480,0]}
+  ],
+  "connections":{"Approved ticket webhook":{"main":[[{"node":"Validate event metadata","type":"main","index":0}]]},"Validate event metadata":{"main":[[{"node":"Return receipt","type":"main","index":0}]]}},
+  "settings":{"executionOrder":"v1"},"active":false
+}
