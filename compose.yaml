@@ -1,0 +1,51 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: desk
+      POSTGRES_USER: desk
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U desk"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+  qdrant:
+    image: qdrant/qdrant:v1.14.1
+    volumes: [vectors:/qdrant/storage]
+  api:
+    build: .
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://desk:${POSTGRES_PASSWORD}@db:5432/desk
+      QDRANT_URL: http://qdrant:6333
+      OLLAMA_URL: http://ollama:11434
+    depends_on:
+      db:
+        condition: service_healthy
+      qdrant:
+        condition: service_started
+    ports: ["127.0.0.1:8000:8000"]
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    depends_on: [api]
+    ports: ["127.0.0.1:8080:80"]
+  n8n:
+    image: n8nio/n8n:1.101.2
+    ports: ["127.0.0.1:5678:5678"]
+    volumes: [workflows:/home/node/.n8n]
+    environment:
+      N8N_SECURE_COOKIE: "false"
+      N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS: "true"
+  ollama:
+    image: ollama/ollama:0.9.0
+    profiles: [llm]
+    volumes: [models:/root/.ollama]
+volumes:
+  pgdata:
+  vectors:
+  workflows:
+  models:
