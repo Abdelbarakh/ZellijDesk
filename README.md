@@ -15,6 +15,19 @@ An independent, AI-assisted IT service desk prototype inspired by common workpla
 
 [Light theme screenshot](assets/screenshots/desktop-light.jpg) · Captured from the deployed synthetic demo.
 
+<!-- platform-access:start -->
+## Downloads & quick install
+
+[![Windows: Source](docs/platform-badges/windows.svg)](#quick-start) [![Linux: Source](https://img.shields.io/badge/Linux-Source-555555?style=for-the-badge&logo=linux&logoColor=white)](#quick-start) [![macOS: Source](https://img.shields.io/badge/macOS-Source-555555?style=for-the-badge&logo=apple&logoColor=white)](#quick-start) [![Android: Browser](https://img.shields.io/badge/Android-Browser-21834F?style=for-the-badge&logo=android&logoColor=white)](https://abdelbarakh.github.io/ZellijDesk/) [![iOS: Browser](https://img.shields.io/badge/iOS-Browser-555555?style=for-the-badge&logo=apple&logoColor=white)](https://abdelbarakh.github.io/ZellijDesk/) [![Web: Open](https://img.shields.io/badge/Web-Open-165DAB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abdelbarakh.github.io/ZellijDesk/)
+
+- **Desktop:** [Run from source](#quick-start) with Node.js / Docker Compose; Windows, Linux and macOS are source-based targets, not published native installers. Compatibility and test coverage vary by OS.
+- **Mobile / Web:** [Open the browser edition](https://abdelbarakh.github.io/ZellijDesk/) on Android, iPhone/iPad or desktop. The browser edition is not a native APK or iOS app; see the project limitations below.
+
+![Google Play: Not listed](https://img.shields.io/badge/Google%20Play-Not%20listed-666666?style=for-the-badge&logo=googleplay&logoColor=white) ![App Store: Not listed](https://img.shields.io/badge/App%20Store-Not%20listed-666666?style=for-the-badge&logo=appstore&logoColor=white)
+
+No verified store listing is linked. Store badges indicate availability status, not download buttons.
+<!-- platform-access:end -->
+
 ## What it does
 - Classifies incoming tickets and derives rule-based priority.
 - Retrieves relevant knowledge chunks, shows source IDs and a retrieval match heuristic.
