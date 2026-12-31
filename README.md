@@ -15,6 +15,10 @@ An independent, AI-assisted IT service desk prototype inspired by common workpla
 
 [Light theme screenshot](assets/screenshots/desktop-light.jpg) · Captured from the deployed synthetic demo.
 
+<!-- technical-navigation:start -->
+**Engineering & technical documentation:** [Engineering quality](docs/ENGINEERING.md) · [Architecture & data flow](docs/ARCHITECTURE.md) · [Inline workflow diagram](#architecture) · [Engineering case study](docs/CASE_STUDY.md) · [Security](docs/SECURITY.md) · [CI & build status](https://github.com/Abdelbarakh/ZellijDesk/actions) · [Tests & verification](#verification)
+<!-- technical-navigation:end -->
+
 <!-- platform-access:start -->
 ## Downloads & quick install
 
